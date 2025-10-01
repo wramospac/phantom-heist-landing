@@ -377,7 +377,7 @@ export default function Prototype() {
           <h4 className="font-bold text-lg mb-3 text-phantom-accent">💡 Sobre este Prototipo</h4>
           <p className="text-gray-300 leading-relaxed">
             Este es un <strong>prototipo de baja fidelidad</strong> basado en el plano arquitectónico real del edificio objetivo. 
-            Las cámaras (puntos rojos) y puertas (líneas amarillas/verdes) están posicionadas según el diseño de nivel. 
+            Las cámaras (puntos rojos) y puertas (líneas amarillas/verdes). 
             En el juego final, el hacker podrá hackear sistemas para desactivar cámaras y abrir puertas de forma progresiva, 
             coordinando con el infiltrado VR en tiempo real.
           </p>
